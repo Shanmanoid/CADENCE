@@ -45,3 +45,5 @@ Thumbs.db
 # misc
 .eslintcache
 .claude/
+
+.vercel

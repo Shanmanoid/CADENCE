@@ -2,7 +2,7 @@
 
 Engineering health platform for technical managers. PR velocity, review depth, incident response — at a glance.
 
-**Live demo:** _(URL будет updated после deploy)_
+**Live demo:** [cadence-swart-three.vercel.app](https://cadence-swart-three.vercel.app)
 
 ---
 
